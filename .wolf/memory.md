@@ -2539,3 +2539,12 @@ No WM dialog defines an Enter handler. Needs a 2-second in-game check: open the 
 | 09:02 | Edited webeditor/README.md | 1→2 lines | ~49 |
 | 09:03 | Web editor step-dialog target combobox: name matches before folder matches (filterPathNames); Targets list unchanged (regroups by folder) | webeditor/app.js, webeditor/README.md | node check ok | ~3k |
 | 09:03 | Session end: 9 writes across 4 files (WMStepDialog.lua, WMStepDialog_spec.lua, app.js, README.md) | 5 reads | ~73120 tok |
+
+## Session: 2026-12-14 12:26
+
+| Time | Action | File(s) | Outcome | ~Tokens |
+|------|--------|---------|---------|--------|
+| 12:27 | Ran GIANTS TestRunner 0.9.25 (build 2026-12-07) on release zip: FAIL only ModDescCheck - descVersion 116, now requires 117 (min=max). All other groups PASS (PublicLuaCheck, ObsoleteFiles, DXT/MipMap). No edits. | modDesc.xml | report | ~5000 |
+| 12:28 | Edited modDesc.xml | "116" → "117" | ~8 |
+| 12:28 | descVersion 116->117 for TestRunner 0.9.25; 1032 tests pass, TestRunner PASS | modDesc.xml | done | ~3000 |
+| 12:28 | Session end: 1 writes across 1 files (modDesc.xml) | 0 reads | ~8 tok |

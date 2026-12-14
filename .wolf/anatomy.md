@@ -1,6 +1,6 @@
 # anatomy.md
 
-> Auto-maintained by OpenWolf. Last scanned: 2026-11-08T08:02:58.944Z
+> Auto-maintained by OpenWolf. Last scanned: 2026-12-14T11:28:22.388Z
 > Files: 63 tracked | Anatomy hits: 0 | Misses: 0
 
 ## ../../../../../.claude/plans/
@@ -73,7 +73,7 @@
 
 - `create_release.ps1` (~270 tok)
 - `LICENSE` (~287 tok)
-- `modDesc.xml` — Declares per (~4332 tok)
+- `modDesc.xml` — Declares per (~4258 tok)
 - `README.md` — Project documentation (~1710 tok)
 
 ## .claude/

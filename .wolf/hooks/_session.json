@@ -1,98 +1,21 @@
 {
-  "session_id": "session-2026-11-08-0852",
-  "started": "2026-11-08T07:52:39.589Z",
-  "files_read": {
-    "c:/Users/Chef/Documents/My Games/FarmingSimulator2025/mods/FS25_WorkflowManager/src/gui/WMStepDialog.lua": {
-      "count": 2,
-      "tokens": 11108,
-      "first_read": "2026-11-08T07:59:43.499Z"
-    },
-    "c:/Users/Chef/Documents/My Games/FarmingSimulator2025/mods/FS25_WorkflowManager/src/integration/AutoDriveIntegration.lua": {
-      "count": 1,
-      "tokens": 11936,
-      "first_read": "2026-11-08T07:59:51.601Z"
-    },
-    "c:/Users/Chef/Documents/My Games/FarmingSimulator2025/mods/FS25_WorkflowManager/tests/specs/WMStepDialog_spec.lua": {
-      "count": 1,
-      "tokens": 13040,
-      "first_read": "2026-11-08T08:00:27.853Z"
-    },
-    "C:/Users/Chef/Documents/My Games/FarmingSimulator2025/mods/FS25_WorkflowManager/webeditor/app.js": {
-      "count": 4,
-      "tokens": 33891,
-      "first_read": "2026-11-08T08:02:10.151Z"
-    },
-    "C:/Users/Chef/Documents/My Games/FarmingSimulator2025/mods/FS25_WorkflowManager/webeditor/README.md": {
-      "count": 1,
-      "tokens": 1710,
-      "first_read": "2026-11-08T08:02:46.663Z"
-    }
-  },
+  "session_id": "session-2026-12-14-1226",
+  "started": "2026-12-14T11:26:26.297Z",
+  "files_read": {},
   "files_written": [
     {
-      "file": "c:/Users/Chef/Documents/My Games/FarmingSimulator2025/mods/FS25_WorkflowManager/src/gui/WMStepDialog.lua",
+      "file": "c:/Users/Chef/Documents/My Games/FarmingSimulator2025/mods/FS25_WorkflowManager/modDesc.xml",
       "action": "edit",
-      "tokens": 351,
-      "at": "2026-11-08T08:00:19.312Z"
-    },
-    {
-      "file": "c:/Users/Chef/Documents/My Games/FarmingSimulator2025/mods/FS25_WorkflowManager/src/gui/WMStepDialog.lua",
-      "action": "edit",
-      "tokens": 27,
-      "at": "2026-11-08T08:00:20.325Z"
-    },
-    {
-      "file": "c:/Users/Chef/Documents/My Games/FarmingSimulator2025/mods/FS25_WorkflowManager/src/gui/WMStepDialog.lua",
-      "action": "edit",
-      "tokens": 20,
-      "at": "2026-11-08T08:00:24.457Z"
-    },
-    {
-      "file": "c:/Users/Chef/Documents/My Games/FarmingSimulator2025/mods/FS25_WorkflowManager/tests/specs/WMStepDialog_spec.lua",
-      "action": "edit",
-      "tokens": 728,
-      "at": "2026-11-08T08:00:38.272Z"
-    },
-    {
-      "file": "C:/Users/Chef/Documents/My Games/FarmingSimulator2025/mods/FS25_WorkflowManager/webeditor/app.js",
-      "action": "edit",
-      "tokens": 206,
-      "at": "2026-11-08T08:02:27.126Z"
-    },
-    {
-      "file": "C:/Users/Chef/Documents/My Games/FarmingSimulator2025/mods/FS25_WorkflowManager/webeditor/app.js",
-      "action": "edit",
-      "tokens": 18,
-      "at": "2026-11-08T08:02:28.237Z"
-    },
-    {
-      "file": "C:/Users/Chef/Documents/My Games/FarmingSimulator2025/mods/FS25_WorkflowManager/webeditor/app.js",
-      "action": "edit",
-      "tokens": 12,
-      "at": "2026-11-08T08:02:29.253Z"
-    },
-    {
-      "file": "C:/Users/Chef/Documents/My Games/FarmingSimulator2025/mods/FS25_WorkflowManager/webeditor/app.js",
-      "action": "edit",
-      "tokens": 20,
-      "at": "2026-11-08T08:02:57.910Z"
-    },
-    {
-      "file": "C:/Users/Chef/Documents/My Games/FarmingSimulator2025/mods/FS25_WorkflowManager/webeditor/README.md",
-      "action": "edit",
-      "tokens": 53,
-      "at": "2026-11-08T08:02:58.975Z"
+      "tokens": 8,
+      "at": "2026-12-14T11:28:22.404Z"
     }
   ],
   "edit_counts": {
-    "src/gui/WMStepDialog.lua": 3,
-    "tests/specs/WMStepDialog_spec.lua": 1,
-    "webeditor/app.js": 4,
-    "webeditor/README.md": 1
+    "modDesc.xml": 1
   },
-  "anatomy_hits": 4,
-  "anatomy_misses": 1,
-  "repeated_reads_warned": 4,
+  "anatomy_hits": 0,
+  "anatomy_misses": 0,
+  "repeated_reads_warned": 0,
   "cerebrum_warnings": 0,
   "stop_count": 2
 }

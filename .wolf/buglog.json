@@ -6701,6 +6701,22 @@
       "related_bugs": [],
       "occurrences": 1,
       "last_seen": "2026-11-08T08:02:58.984Z"
+    },
+    {
+      "id": "bug-404",
+      "timestamp": "2026-12-14T11:28:22.409Z",
+      "error_message": "Incorrect value in code",
+      "file": "modDesc.xml",
+      "root_cause": "Had \"116\"",
+      "fix": "Changed to \"117\"",
+      "tags": [
+        "auto-detected",
+        "wrong-value",
+        "xml"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-12-14T11:28:22.409Z"
     }
   ]
 }
